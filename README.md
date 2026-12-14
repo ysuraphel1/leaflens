@@ -56,12 +56,12 @@ Or point `DATABASE_URL` in `.env` at an existing PostgreSQL instance.
 
 ```bash
 cd backend
-python -m venv .venv
+python3 -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
 # Run the API server
-uvicorn backend.main:app --reload --host 0.0.0.0 --port 8000
+uvicorn main:app --reload --host 0.0.0.0 --port 8000
 ```
 
 The API is now at `http://localhost:8000`.  
