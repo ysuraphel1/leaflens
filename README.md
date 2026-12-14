@@ -59,9 +59,10 @@ cd backend
 python3 -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
+cd ..   # back to the repo root; the code imports `backend.*`
 
-# Run the API server
-uvicorn main:app --reload --host 0.0.0.0 --port 8000
+# Run the API server (from the repo root)
+uvicorn backend.main:app --reload --host 0.0.0.0 --port 8000
 ```
 
 The API is now at `http://localhost:8000`.  
